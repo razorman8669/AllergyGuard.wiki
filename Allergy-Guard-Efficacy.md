@@ -20,7 +20,7 @@ That's a reduction of more than 50% of the airflow velocity which is a substanti
 ### Testing AQI
 The second test was the most important, the indoor AQI when window is open.  I ran the test during a period of smokey outdoor air when the outside AQI fluctuated between 120 and 180 while my indoor air was a consistent ~20 AQI with all windows closed and Enviroklenz Mobile Air Purifier running.  I placed a PurpleAir sensor on the windowsill of the Allergy Guard window and opened the window fully.  After 30 minutes the indoor AQI measured the same as the outside AQI.  I closed the window and the AQI almost immediately started dropping back to the baseline of 20.  A few hours later, I reopened the window and once again the AQI spiked rapidly to the same as the outdoor AQI over a period of 30 minutes and then after closing, it quickly dropped back to baseline.
 
-<img src="https://github.com/razorman8669/AllergyGuard/blob/master/AQI_sensor_readings.jpg?raw=true" width="900">
+<img src="https://github.com/razorman8669/AllergyGuard/blob/master/pm2.5AQI.jpg?raw=true" width="900">
 
 One can deduce that the screen has zero efficacy of blocking pm2.5 particulate.  We can also see that it also has zero efficacy at blocking pm10 particulate during the same time series.
 
