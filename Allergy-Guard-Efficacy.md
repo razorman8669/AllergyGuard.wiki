@@ -11,9 +11,9 @@ With my "QuietCool whole house fan" turned on Low setting, I used an anemometer 
 * The Standard bug screen measured **4.7 mph**
 * No Screen **5.1 mph**
 
-<img src="https://github.com/razorman8669/AllergyGuard/blob/master/AllergyGuardAirflowTest.jpg?raw=true" width="450">
-<img src="https://github.com/razorman8669/AllergyGuard/blob/master/StandardScreenAirflow.jpg?raw=true" width="450">
-<img src="https://github.com/razorman8669/AllergyGuard/blob/master/NoScreen.jpg?raw=true" width="450">
+<img src="https://github.com/razorman8669/AllergyGuard/blob/master/AllergyGuardAirflowTest.jpg?raw=true" width="420">
+<img src="https://github.com/razorman8669/AllergyGuard/blob/master/StandardScreenAirflow.jpg?raw=true" width="420">
+<img src="https://github.com/razorman8669/AllergyGuard/blob/master/NoScreen.jpg?raw=true" width="420">
 
 That's a reduction of more than 50% of the airflow velocity which is a substantial reduction for a product that is advertised as having an 85% porosity.
 
