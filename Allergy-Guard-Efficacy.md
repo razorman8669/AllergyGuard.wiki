@@ -28,7 +28,7 @@ One can deduce that the screen has zero efficacy of blocking pm2.5 particulate. 
 
 ### Other Notes
 * The screen emits a pungent VOC smell of plastic when the window is open, which further diminishes the indoor air quality.
-* The visibility out of the window is also very poor, and while the sun is shinning through it, you can't see out as it lights up fully gray.
+* The visibility out of the window is also very poor, and while the sun is shinning, you can't see out as it lights up fully gray.
 <img src="https://github.com/razorman8669/AllergyGuard/blob/master/VisibilityWith.jpg?raw=true" width="400">
 <img src="https://github.com/razorman8669/AllergyGuard/blob/master/VisibilityWithout.jpg?raw=true" width="400">
 
